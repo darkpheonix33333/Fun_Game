@@ -1,0 +1,4 @@
+{"name":"oddverse-client","private":true,"type":"module",
+"scripts":{"dev":"vite --host","build":"tsc --noEmit && vite build --base=./"},
+"dependencies":{"colyseus.js":"0.16.19","phaser":"3.90.0"},
+"devDependencies":{"typescript":"5.8.3","vite":"6.3.5"}}

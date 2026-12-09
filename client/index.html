@@ -1,0 +1,12 @@
+<!doctype html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>ODDVERSE</title>
+<style>body{margin:0;overflow:hidden;background:#1b1530;color:#fff;font-family:sans-serif;touch-action:none}
+#menu{position:fixed;inset:0;display:grid;place-content:center;gap:.6rem;text-align:center;background:#1b1530}
+#hud{position:fixed;top:8px;left:8px;z-index:1}input,button{font-size:1.2rem;padding:.5rem}</style>
+<div id="game"></div><div id="hud"></div>
+<div id="menu"><h1>ODDVERSE</h1><p>Normal people. Extraordinary problems.</p>
+<input id="name" placeholder="Your name" maxlength="16"><button id="create">Create room</button>
+<input id="code" placeholder="Room code" maxlength="5"><button id="join">Join room</button>
+<p id="error"></p></div>
+<script type="module" src="/src/main.ts"></script>

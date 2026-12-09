@@ -1,0 +1,2 @@
+{"name":"oddverse-server","private":true,"scripts":{"dev":"tsx watch src/index.ts"},
+"dependencies":{"colyseus":"0.16.4"},"devDependencies":{"tsx":"4.19.4","colyseus.js":"0.16.19"}}
