@@ -1,2 +1,17 @@
-{"name":"oddverse-server","private":true,"scripts":{"dev":"tsx watch src/index.ts"},
-"dependencies":{"colyseus":"0.16.4"},"devDependencies":{"tsx":"4.19.4","colyseus.js":"0.16.19"}}
+{
+  "name": "oddverse-server",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/index.ts"
+  },
+  "dependencies": {
+    "colyseus": "0.16.4",
+    "@colyseus/core": "0.16.17",
+    "@colyseus/schema": "3.0.0"
+  },
+  "devDependencies": {
+    "tsx": "4.19.4",
+    "colyseus.js": "0.16.19",
+    "typescript": "5.8.3"
+  }
+}
